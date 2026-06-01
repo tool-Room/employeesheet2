@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tool Room Project Details</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        /* Blueprint grid background effect to match the industrial theme */
+        .blueprint-bg {
+            background-color: #eef4f8;
+            background-image: 
+                linear-gradient(#e0e9f0 1px, transparent 1px),
+                linear-gradient(90deg, #e0e9f0 1px, transparent 1px);
+            background-size: 30px 30px;
+        }
+        /* Brushed metallic look for top header and components */
+        .metallic-panel {
+            background: linear-gradient(180deg, #9cb4c9 0%, #7a94aa 100%);
+            border-bottom: 2px solid #5d7385;
+            box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.4), 0 4px 6px -1px rgba(0, 0, 0, 0.15);
+        }
+        /* Soft tactile shadows for standard blocks */
+        .industrial-shadow {
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), inset 0 1px 0 rgba(255, 255, 255, 0.6);
+        }
+    </style>
+</head>
+<body class="blueprint-bg min-h-screen flex flex-col font-sans select-none text-slate-800">
+
+    <header class="metallic-panel px-6 py-3 flex items-center justify-between text-slate-900">
+        <div class="flex items-center gap-4">
+            <div class="flex items-center gap-2 border-r border-slate-700/30 pr-4">
+                <i class="fa-solid fa-gear text-2xl text-slate-800 animate-spin-slow"></i>
+                <span class="font-black tracking-wider text-xl text-slate-800 border-b-2 border-slate-800">TOOL ROOM</span>
+            </div>
+            <div>
+                <h1 class="text-xl font-bold tracking-tight text-slate-900 leading-tight">PROJECT DETAILS</h1>
+                <p class="text-xs font-semibold text-slate-700 tracking-wide uppercase">LEADED BY: NAGARAJA KAMBLE</p>
+            </div>
+        </div>
+
+        <div class="hidden lg:flex items-center gap-6 text-xs font-medium text-slate-800">
+            <div class="flex flex-col gap-0.5">
+                <div><span class="font-bold">START DATE:</span> DD/MM/YY</div>
+                <div><span class="font-bold">END DATE:</span> DD/MM/YY</div>
+                <div><span class="font-bold">ACTUAL END DATE:</span> DD/MM/YY</div>
+            </div>
+            
+            <div class="flex flex-col items-center">
+                <span class="font-bold self-start">PROGRESS:</span>
+                <div class="w-32 h-3 bg-slate-300 rounded-full overflow-hidden border border-slate-400 relative mt-0.5">
+                    <div class="h-full bg-gradient-to-r from-teal-500 to-emerald-400 w-1/2"></div>
+                </div>
+                <div class="flex justify-between w-32 text-[10px] font-bold text-slate-600 px-0.5">
+                    <span>0</span><span>50</span><span>100</span>
+                </div>
+            </div>
+
+            <div class="flex items-center gap-2 bg-slate-100/50 px-3 py-2 rounded border border-slate-400/40">
+                <i class="fa-solid fa-industry text-base text-slate-700"></i>
+                <div>
+                    <div class="text-[10px] font-bold uppercase text-slate-500">Machine Type</div>
+                    <div class="font-bold text-slate-900">Lathe-M1</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="flex items-center gap-2">
+            <button class="w-10 h-10 bg-slate-200 border border-slate-400 hover:bg-slate-300 active:bg-slate-400 text-slate-700 rounded flex items-center justify-center industrial-shadow transition duration-150">
+                <i class="fa-solid fa-eye text-lg"></i>
+            </button>
+            <button class="w-10 h-10 bg-slate-200 border border-slate-400 hover:bg-slate-300 active:bg-slate-400 text-slate-700 rounded flex items-center justify-center industrial-shadow transition duration-150">
+                <i class="fa-solid fa-house text-lg"></i>
+            </button>
+            <button class="px-5 h-10 bg-gradient-to-b from-slate-200 to-slate-300 border border-slate-400 hover:from-slate-300 hover:to-slate-400 active:from-slate-400 active:to-slate-500 text-slate-800 font-bold tracking-wider text-sm rounded uppercase industrial-shadow transition duration-150">
+                LOGIN
+            </button>
+        </div>
+    </header>
+
+    <main class="flex-1 grid grid-cols-1 xl:grid-cols-3 gap-6 p-6 items-stretch">
+        
+        <div class="xl:col-span-2 flex flex-col gap-4">
+            
+            <div class="bg-white border border-slate-300/80 rounded-xl p-5 shadow-sm flex-1 flex flex-col">
+                <h3 class="text-sm font-bold uppercase tracking-wider text-slate-500 mb-2 flex items-center gap-2">
+                    <i class="fa-solid fa-file-lines text-slate-400"></i> Project Description
+                </h3>
+                <p class="text-sm text-slate-700 leading-relaxed text-justify">
+                    The project involves the detailed designing of a specialized CNC milling jig for the Lathe-M1 station. Key deliverables include a complete P&ID, detailed CAD drawings, and a full Bill of Materials (BOM). The jig design must incorporate automated clamping mechanisms and sensor integration, as specified in the accompanying technical brief. The assembly must accommodate varied workpiece geometries within a tolerance of +/- 0.05mm across all surfaces. The current phase is Designing, awaiting final BOM approval from stakeholders. All contact details for designing and manufacturing are listed below.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                
+                <div class="flex flex-col gap-2.5">
+                    <div class="bg-gradient-to-r from-amber-500 to-amber-400 text-white font-bold p-3.5 rounded-xl border border-amber-600/50 flex items-center justify-between industrial-shadow">
+                        <div class="flex items-center gap-3">
+                            <i class="fa-solid fa-compass-drafting text-xl drop-shadow"></i>
+                            <span class="tracking-wide">DESIGNING</span>
+                        </div>
+                        <div class="w-5 h-5 bg-white rounded border border-amber-600/30 flex items-center justify-center">
+                            <i class="fa-solid fa-check text-amber-600 text-xs"></i>
+                        </div>
+                    </div>
+                    <div class="bg-gradient-to-r from-amber-500 to-amber-400 text-white font-bold p-3.5 rounded-xl border border-amber-600/50 flex items-center justify-between industrial-shadow">
+                        <div class="flex items-center gap-3">
+                            <i class="fa-solid fa-gears text-xl drop-shadow"></i>
+                            <span class="tracking-wide">MANUFACTURING</span>
+                        </div>
+                        <div class="w-5 h-5 bg-white rounded border border-amber-600/30 flex items-center justify-center">
+                            <i class="fa-solid fa-check text-amber-600 text-xs"></i>
+                        </div>
+                    </div>
+                    <div class="bg-gradient-to-r from-amber-500 to-amber-400 text-white font-bold p-3.5 rounded-xl border border-amber-600/50 flex items-center justify-between industrial-shadow">
+                        <div class="flex items-center gap-3">
+                            <i class="fa-solid fa-robot text-xl drop-shadow"></i>
+                            <span class="tracking-wide">AUTOMATION</span>
+                        </div>
+                        <div class="w-5 h-5 bg-white rounded border border-amber-600/30 flex items-center justify-center">
+                            <i class="fa-solid fa-check text-amber-600 text-xs"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-gradient-to-b from-red-700 to-red-800 text-red-100 p-4 rounded-xl border border-red-900 shadow-inner flex flex-col justify-between">
+                    <h4 class="text-xs font-bold uppercase tracking-widest text-red-200 border-b border-red-600/40 pb-1 mb-2">
+                        PROJECT CONTACTS
+                    </h4>
+                    <div class="grid grid-cols-1 gap-1.5 text-xs font-mono">
+                        <div><span class="text-red-300 font-semibold">DESIGNING TYPE:</span> [Type Detail]</div>
+                        <div><span class="text-red-300 font-semibold">DESIGNER NAME:</span> [Name Detail]</div>
+                        <div><span class="text-red-300 font-semibold">DESIGNER CONTACT:</span> [Contact Detail]</div>
+                        <div class="border-t border-red-600/20 my-0.5"></div>
+                        <div><span class="text-red-300 font-semibold">MFG TYPE:</span> [Type Detail]</div>
+                        <div><span class="text-red-300 font-semibold">MFGER NAME:</span> [Name Detail]</div>
+                        <div><span class="text-red-300 font-semibold">MFG CONTACT:</span> [Contact Detail]</div>
+                        <div class="border-t border-red-600/20 my-0.5"></div>
+                        <div><span class="text-red-300 font-semibold">AUTOMATION TYPE:</span> [Type Detail]</div>
+                        <div><span class="text-red-300 font-semibold">AUTOMATION NAME:</span> [Name Detail]</div>
+                        <div><span class="text-red-300 font-semibold">AUTOMATION CONTACT:</span> [Contact Detail]</div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="flex flex-wrap items-center gap-3 mt-auto">
+                <button class="px-6 py-2.5 bg-gradient-to-b from-red-600 to-red-700 hover:from-red-700 hover:to-red-800 active:from-red-800 text-white font-bold text-xs tracking-wider uppercase rounded-lg border border-red-800 industrial-shadow transition">
+                    BOM
+                </button>
+                <button class="px-6 py-2.5 bg-gradient-to-b from-red-600 to-red-700 hover:from-red-700 hover:to-red-800 active:from-red-800 text-white font-bold text-xs tracking-wider uppercase rounded-lg border border-red-800 industrial-shadow transition">
+                    PURCHASE MATERIAL
+                </button>
+                <button class="px-6 py-2.5 bg-gradient-to-b from-red-600 to-red-700 hover:from-red-700 hover:to-red-800 active:from-red-800 text-white font-bold text-xs tracking-wider uppercase rounded-lg border border-red-800 industrial-shadow transition">
+                    P&ID
+                </button>
+                <button class="w-10 py-2.5 bg-gradient-to-b from-blue-600 to-blue-700 hover:from-blue-700 hover:to-blue-800 active:from-blue-800 text-white font-bold text-xs rounded-lg border border-blue-800 industrial-shadow transition flex items-center justify-center">
+                    <i class="fa-solid fa-plus"></i>
+                </button>
+            </div>
+
+        </div>
+
+        <div class="flex flex-col gap-4 h-full">
+            
+            <div class="bg-gradient-to-br from-slate-600 to-slate-700 border-2 border-slate-500 rounded-xl flex-1 flex flex-col items-center justify-center p-8 text-center text-slate-300 relative overflow-hidden industrial-shadow">
+                <div class="absolute inset-0 opacity-10 pointer-events-none" style="background-image: radial-gradient(circle, white 1px, transparent 1px); background-size: 16px 16px;"></div>
+                
+                <h3 class="absolute top-4 left-4 text-xs font-bold uppercase tracking-widest text-slate-400">
+                    PROJECT IMAGE
+                </h3>
+                
+                <div class="space-y-4 relative z-10">
+                    <i class="fa-solid fa-camera text-6xl text-slate-400/80 drop-shadow"></i>
+                    <div class="text-xl font-black tracking-widest uppercase text-slate-400">IMAGE PLACEHOLDER</div>
+                    <p class="text-xs text-slate-400 max-w-xs mx-auto">Upload technical schematics, 3D CAD renders, or production room snapshots here.</p>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-4 gap-3">
+                <button class="py-2.5 bg-gradient-to-b from-blue-600 to-blue-700 hover:from-blue-700 hover:to-blue-800 text-white font-bold rounded-lg border border-blue-800 flex items-center justify-center industrial-shadow transition">
+                    <i class="fa-solid fa-plus"></i>
+                </button>
+                <button class="py-2.5 bg-gradient-to-b from-blue-600 to-blue-700 hover:from-blue-700 hover:to-blue-800 text-white font-bold rounded-lg border border-blue-800 flex items-center justify-center industrial-shadow transition">
+                    <i class="fa-solid fa-plus"></i>
+                </button>
+                <button class="py-2.5 bg-gradient-to-b from-blue-600 to-blue-700 hover:from-blue-700 hover:to-blue-800 text-white font-bold rounded-lg border border-blue-800 flex items-center justify-center industrial-shadow transition">
+                    <i class="fa-solid fa-plus"></i>
+                </button>
+                <button class="py-2.5 bg-gradient-to-b from-blue-600 to-blue-700 hover:from-blue-700 hover:to-blue-800 text-white font-bold rounded-lg border border-blue-800 flex items-center justify-center industrial-shadow transition">
+                    <i class="fa-solid fa-plus"></i>
+                </button>
+            </div>
+
+        </div>
+
+    </main>
+
+    <footer class="bg-slate-300 border-t border-slate-400/60 py-2 px-6 flex flex-col sm:flex-row items-center justify-between text-[11px] font-semibold tracking-wide text-slate-600 uppercase">
+        <div>© 2026 Forbes Marshall — All Rights Reserved</div>
+        <div class="flex items-center gap-1.5 mt-1 sm:mt-0">
+            <span>Designed By Tool Room</span>
+            <i class="fa-solid fa-laptop-code text-slate-500"></i>
+        </div>
+    </footer>
+
+</body>
+</html>
